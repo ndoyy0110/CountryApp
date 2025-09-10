@@ -1,0 +1,15 @@
+<resources>
+    <array name="provinces">
+        <item name="Aceh"  />
+        <item name="Bali"  />
+        <item name="Banten" />
+        <item name="Bengkulu" />
+        <item name="Gorontalo" />
+        <item name="Jakarta" />
+        <item name="Jambi" />
+        <item name="Jawa Barat" />
+        <item name="Jawa Tengah" />
+        <item name="Jawa Timur"/>
+    </array>
+    <string name="app_name">Country App</string>
+</resources>
